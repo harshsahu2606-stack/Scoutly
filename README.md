@@ -190,7 +190,7 @@ flowchart TD
 
 ### 1. Clone & Install
 ```bash
-git clone https://github.com/yashharfode/Scoutly.git
+git clone https://github.com/harshsahu2606-stack/Scoutly.git
 cd Scoutly
 npm run install:all
 ```
@@ -236,8 +236,8 @@ Scoutly includes a dedicated **Judge Demo Mode** pre-configured for live present
 ---
 
 <div align="center">
-
-Built with ❤️ by **[Yash Harfode](https://github.com/yashharfode/)** • *Scoutly AI Agent*
+ 
+Built with ❤️ by **[Harsh Sahu](https://github.com/harshsahu2606-stack)** • *Scoutly AI Agent*
 
 </div>
 
