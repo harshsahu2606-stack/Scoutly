@@ -1,6 +1,6 @@
 {
   "cybersecurity and_all_0": {
-    "timestamp": 1787393059883,
+    "timestamp": 1787393887251,
     "results": [
       {
         "id": "wellfound-troopr-ai",
@@ -40,7 +40,7 @@
           "bengaluru"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 98,
         "matchReasons": [
           "✓ React matches profile",
@@ -95,7 +95,7 @@
           "ppo"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 98,
         "matchReasons": [
           "✓ Python matches profile",
@@ -152,7 +152,7 @@
           "high-stipend"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 98,
         "matchReasons": [
           "✓ Python matches profile",
@@ -205,7 +205,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 97,
         "matchReasons": [
           "✓ Python matches profile",
@@ -257,7 +257,7 @@
           "python"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 96,
         "matchReasons": [
           "✓ Python matches profile",
@@ -308,7 +308,7 @@
           "design-tech"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.984Z",
+        "discoveredAt": "2026-08-22T10:18:04.936Z",
         "matchScore": 91,
         "matchReasons": [
           "✓ Python matches profile",
@@ -361,7 +361,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 86,
         "matchReasons": [
           "✓ React matches profile",
@@ -409,7 +409,7 @@
           "cybersecurity"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.983Z",
+        "discoveredAt": "2026-08-22T10:18:04.936Z",
         "matchScore": 85,
         "matchReasons": [
           "✓ Ethical Hacking matches profile",
@@ -457,7 +457,7 @@
           "security"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.984Z",
+        "discoveredAt": "2026-08-22T10:18:04.936Z",
         "matchScore": 85,
         "matchReasons": [
           "✓ Node.js matches profile",
@@ -513,7 +513,7 @@
           "remote-ai"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 81,
         "matchReasons": [
           "✓ React matches profile",
@@ -562,7 +562,7 @@
           "cloud"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.984Z",
+        "discoveredAt": "2026-08-22T10:18:04.936Z",
         "matchScore": 81,
         "matchReasons": [
           "✓ Python matches profile",
@@ -610,7 +610,7 @@
           "network-security"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.984Z",
+        "discoveredAt": "2026-08-22T10:18:04.936Z",
         "matchScore": 79,
         "matchReasons": [
           "✓ Python matches profile",
@@ -661,7 +661,7 @@
           "postgresql"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 78,
         "matchReasons": [
           "✓ Node.js matches profile",
@@ -718,7 +718,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 77,
         "matchReasons": [
           "✓ React matches profile",
@@ -769,7 +769,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 77,
         "matchReasons": [
           "✓ Python matches profile",
@@ -816,7 +816,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.319Z",
+        "discoveredAt": "2026-08-22T10:18:06.758Z",
         "matchScore": 77,
         "matchReasons": [
           "✓ Python matches profile",
@@ -865,7 +865,7 @@
           "pune"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 74,
         "matchReasons": [
           "✓ Python matches profile",
@@ -912,7 +912,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.319Z",
+        "discoveredAt": "2026-08-22T10:18:06.759Z",
         "matchScore": 72,
         "matchReasons": [
           "✓ Python matches profile",
@@ -957,7 +957,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.321Z",
+        "discoveredAt": "2026-08-22T10:18:06.760Z",
         "matchScore": 72,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1002,7 +1002,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.762Z",
         "matchScore": 72,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1049,7 +1049,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 65,
         "matchReasons": [
           "✓ Aligns with target career domain",
@@ -1098,7 +1098,7 @@
           "agentic"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 65,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1150,7 +1150,7 @@
           "bengaluru"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 65,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1198,7 +1198,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 61,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1245,7 +1245,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 61,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1290,7 +1290,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.320Z",
+        "discoveredAt": "2026-08-22T10:18:06.760Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1334,7 +1334,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.321Z",
+        "discoveredAt": "2026-08-22T10:18:06.760Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1378,7 +1378,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.321Z",
+        "discoveredAt": "2026-08-22T10:18:06.761Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1422,7 +1422,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.321Z",
+        "discoveredAt": "2026-08-22T10:18:06.761Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1466,7 +1466,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.321Z",
+        "discoveredAt": "2026-08-22T10:18:06.761Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1510,7 +1510,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.761Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1554,7 +1554,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.761Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1598,7 +1598,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.763Z",
         "matchScore": 52,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1649,7 +1649,7 @@
           "databases"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 49,
         "matchReasons": [
           "✓ Node.js matches profile",
@@ -1694,7 +1694,7 @@
           "analyst"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.984Z",
+        "discoveredAt": "2026-08-22T10:18:04.936Z",
         "matchScore": 49,
         "matchReasons": [
           "✓ Network Traffic Analysis matches profile",
@@ -1738,7 +1738,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.320Z",
+        "discoveredAt": "2026-08-22T10:18:06.759Z",
         "matchScore": 47,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1781,7 +1781,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.320Z",
+        "discoveredAt": "2026-08-22T10:18:06.759Z",
         "matchScore": 47,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1824,7 +1824,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.761Z",
         "matchScore": 47,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1867,7 +1867,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.762Z",
         "matchScore": 47,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1910,7 +1910,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.322Z",
+        "discoveredAt": "2026-08-22T10:18:06.763Z",
         "matchScore": 47,
         "matchReasons": [
           "✓ Python matches profile",
@@ -1957,7 +1957,7 @@
           "verified"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:17.081Z",
+        "discoveredAt": "2026-08-22T10:18:07.247Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ ethical hacking matches profile",
@@ -2004,7 +2004,7 @@
           "verified"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:17.081Z",
+        "discoveredAt": "2026-08-22T10:18:07.247Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ ethical hacking matches profile",
@@ -2051,7 +2051,7 @@
           "verified"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:17.081Z",
+        "discoveredAt": "2026-08-22T10:18:07.247Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ ethical hacking matches profile",
@@ -2098,7 +2098,7 @@
           "verified"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:17.081Z",
+        "discoveredAt": "2026-08-22T10:18:07.247Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ ethical hacking matches profile",
@@ -2145,7 +2145,7 @@
           "verified"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:17.082Z",
+        "discoveredAt": "2026-08-22T10:18:07.247Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ ethical hacking matches profile",
@@ -2192,7 +2192,7 @@
           "verified"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:17.082Z",
+        "discoveredAt": "2026-08-22T10:18:07.247Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ ethical hacking matches profile",
@@ -2237,7 +2237,7 @@
           "high-stipend"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ Aligns with target career domain",
@@ -2280,7 +2280,7 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ Remote opportunity",
@@ -2324,7 +2324,7 @@
           "ppo"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 45,
         "matchReasons": [
           "✓ Remote opportunity",
@@ -2370,7 +2370,7 @@
           "high-stipend"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 44,
         "matchReasons": [
           "✓ Remote opportunity",
@@ -2413,7 +2413,7 @@
           "live-feed"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:19.321Z",
+        "discoveredAt": "2026-08-22T10:18:06.760Z",
         "matchScore": 42,
         "matchReasons": [
           "✓ Python matches profile",
@@ -2457,12 +2457,92 @@
           "remote"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.981Z",
+        "discoveredAt": "2026-08-22T10:18:04.934Z",
         "matchScore": 40,
         "matchReasons": [
           "✓ Remote opportunity",
           "✓ Student eligible",
           "🧠 AI Learned: Favored remote setup"
+        ]
+      },
+      {
+        "id": "unstop-1742855",
+        "title": "Lead Generation Marketing Internship",
+        "company": "Airkrit India Pvt. Ltd.",
+        "description": "Live internship at Airkrit India Pvt. Ltd. discovered via Unstop.",
+        "location": "online",
+        "mode": "unknown",
+        "stipend": {
+          "min": 15000,
+          "max": 15000,
+          "currency": "INR",
+          "display": "₹15,000/month"
+        },
+        "duration": "2-4 Months",
+        "skills": [
+          "cybersecurity and",
+          "Software Development",
+          "Web"
+        ],
+        "experience": "Students / Recent Graduates",
+        "eligibility": "Open to all enrolled college students",
+        "deadline": "2026-09-04",
+        "postedDate": "Live Feed",
+        "source": "Unstop India",
+        "sourceUrl": "https://unstop.com/internships?searchTerm=cybersecurity%20and",
+        "applicationUrl": "https://unstop.com/internships/lead-generation-marketing-internship-airkrit-india-pvt-ltd-1742855",
+        "organizationUrl": null,
+        "tags": [
+          "unstop",
+          "student-internship",
+          "india"
+        ],
+        "verified": true,
+        "discoveredAt": "2026-08-22T10:18:06.127Z",
+        "matchScore": 40,
+        "matchReasons": [
+          "✓ Stipend meets preference",
+          "✓ Student eligible"
+        ]
+      },
+      {
+        "id": "unstop-1742832",
+        "title": "Front End Developer Internship",
+        "company": "Aimnod Services",
+        "description": "Live internship at Aimnod Services discovered via Unstop.",
+        "location": "online",
+        "mode": "unknown",
+        "stipend": {
+          "min": 15000,
+          "max": 15000,
+          "currency": "INR",
+          "display": "₹15,000/month"
+        },
+        "duration": "2-4 Months",
+        "skills": [
+          "cybersecurity and",
+          "Software Development",
+          "Web"
+        ],
+        "experience": "Students / Recent Graduates",
+        "eligibility": "Open to all enrolled college students",
+        "deadline": "2026-09-04",
+        "postedDate": "Live Feed",
+        "source": "Unstop India",
+        "sourceUrl": "https://unstop.com/internships?searchTerm=cybersecurity%20and",
+        "applicationUrl": "https://unstop.com/internships/front-end-developer-internship-aimnod-services-1742832",
+        "organizationUrl": null,
+        "tags": [
+          "unstop",
+          "student-internship",
+          "india"
+        ],
+        "verified": true,
+        "discoveredAt": "2026-08-22T10:18:06.127Z",
+        "matchScore": 40,
+        "matchReasons": [
+          "✓ Stipend meets preference",
+          "✓ Student eligible"
         ]
       },
       {
@@ -2498,7 +2578,7 @@
           "india"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:18.956Z",
+        "discoveredAt": "2026-08-22T10:18:06.127Z",
         "matchScore": 40,
         "matchReasons": [
           "✓ Stipend meets preference",
@@ -2538,87 +2618,7 @@
           "india"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:18.956Z",
-        "matchScore": 40,
-        "matchReasons": [
-          "✓ Stipend meets preference",
-          "✓ Student eligible"
-        ]
-      },
-      {
-        "id": "unstop-1742808",
-        "title": "Business Development Associate Internship",
-        "company": "Skillumni",
-        "description": "Live internship at Skillumni discovered via Unstop.",
-        "location": "online",
-        "mode": "unknown",
-        "stipend": {
-          "min": 15000,
-          "max": 15000,
-          "currency": "INR",
-          "display": "₹15,000/month"
-        },
-        "duration": "2-4 Months",
-        "skills": [
-          "cybersecurity and",
-          "Software Development",
-          "Web"
-        ],
-        "experience": "Students / Recent Graduates",
-        "eligibility": "Open to all enrolled college students",
-        "deadline": "2026-09-04",
-        "postedDate": "Live Feed",
-        "source": "Unstop India",
-        "sourceUrl": "https://unstop.com/internships?searchTerm=cybersecurity%20and",
-        "applicationUrl": "https://unstop.com/internships/business-development-associate-internship-skillumni-1742808",
-        "organizationUrl": null,
-        "tags": [
-          "unstop",
-          "student-internship",
-          "india"
-        ],
-        "verified": true,
-        "discoveredAt": "2026-08-22T10:04:18.956Z",
-        "matchScore": 40,
-        "matchReasons": [
-          "✓ Stipend meets preference",
-          "✓ Student eligible"
-        ]
-      },
-      {
-        "id": "unstop-1742799",
-        "title": "Advisor Sourcing & Insurance Business Development Internship",
-        "company": "Kaiser Abbott Private Limited",
-        "description": "Live internship at Kaiser Abbott Private Limited discovered via Unstop.",
-        "location": "online",
-        "mode": "unknown",
-        "stipend": {
-          "min": 15000,
-          "max": 15000,
-          "currency": "INR",
-          "display": "₹15,000/month"
-        },
-        "duration": "2-4 Months",
-        "skills": [
-          "cybersecurity and",
-          "Software Development",
-          "Web"
-        ],
-        "experience": "Students / Recent Graduates",
-        "eligibility": "Open to all enrolled college students",
-        "deadline": "2026-09-04",
-        "postedDate": "Live Feed",
-        "source": "Unstop India",
-        "sourceUrl": "https://unstop.com/internships?searchTerm=cybersecurity%20and",
-        "applicationUrl": "https://unstop.com/internships/advisor-sourcing-insurance-business-development-internship-kaiser-abbott-private-limited-1742799",
-        "organizationUrl": null,
-        "tags": [
-          "unstop",
-          "student-internship",
-          "india"
-        ],
-        "verified": true,
-        "discoveredAt": "2026-08-22T10:04:18.956Z",
+        "discoveredAt": "2026-08-22T10:18:06.127Z",
         "matchScore": 40,
         "matchReasons": [
           "✓ Stipend meets preference",
@@ -2663,7 +2663,7 @@
           "bengaluru"
         ],
         "verified": true,
-        "discoveredAt": "2026-08-22T10:04:14.982Z",
+        "discoveredAt": "2026-08-22T10:18:04.935Z",
         "matchScore": 40,
         "matchReasons": [
           "✓ React matches profile",
@@ -2679,28 +2679,28 @@
         "name": "Internshala",
         "status": "no_results",
         "count": 0,
-        "durationMs": 4896
+        "durationMs": 1573
       },
       {
         "id": "company_careers",
         "name": "Direct Company Career Portals",
         "status": "success",
         "count": 10,
-        "durationMs": 2103
+        "durationMs": 2314
       },
       {
         "id": "unstop",
         "name": "Unstop India",
         "status": "success",
         "count": 13,
-        "durationMs": 3975
+        "durationMs": 1193
       },
       {
         "id": "wellfound",
         "name": "Wellfound & Tech Startups",
         "status": "success",
         "count": 32,
-        "durationMs": 4341
+        "durationMs": 1828
       },
       {
         "id": "aicte",
@@ -2714,7 +2714,7 @@
         "name": "Indeed India",
         "status": "success",
         "count": 1,
-        "durationMs": 1
+        "durationMs": 0
       },
       {
         "id": "foundit",
